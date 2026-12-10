@@ -1,0 +1,10 @@
+streamlit
+pandas
+python-dotenv
+langchain
+langgraph
+langchain-groq
+scikit-learn
+openpyxl
+pypdf
+python-docx
